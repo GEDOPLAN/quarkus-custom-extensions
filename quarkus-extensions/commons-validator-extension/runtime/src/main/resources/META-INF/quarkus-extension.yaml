@@ -1,0 +1,4 @@
+name: Commons Validator Extension
+description: Bereitstellung der Apache Commons Validatoren in Quarkus.
+metadata:
+  status: "preview"

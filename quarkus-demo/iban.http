@@ -1,0 +1,11 @@
+POST http://localhost:8080/validator
+Content-Type: text/plain
+
+DE02120300000000202051
+
+###
+
+POST http://localhost:8080/validator
+Content-Type: text/plain
+
+DE0712341234123412341

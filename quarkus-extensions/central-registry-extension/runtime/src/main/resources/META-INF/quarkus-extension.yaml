@@ -1,0 +1,5 @@
+name: GEDOPLAN Central Registry
+description: Beim Start der Anwendung wird der aktuelle Betriebsmodus an eine zentrale Instanz gesendet.
+metadata:
+  icon-url: https://gedoplan.de/wp-content/uploads/2023/03/Gedopln-Logo-Favicon.svg
+  status: "preview"
