@@ -45,11 +45,10 @@ class CentralRegistryExtensionProcessor {
 
   @BuildStep(onlyIf = { IsDevServicesSupportedByLaunchMode.class, DevServicesConfig.Enabled.class })
   public DevServicesResultBuildItem createDevContainer() {
-    DockerImageName dockerImageName = DockerImageName.parse("markus/central-registry:1.0.0-SNAPSHOT");
+    DockerImageName dockerImageName = DockerImageName.parse("gedoplan/central-registry:1.0.0-SNAPSHOT");
     GenericContainer container = new GenericContainer<>(dockerImageName)
         .withExposedPorts(SERVICE_PORT)
         .waitingFor(Wait.forListeningPorts(SERVICE_PORT))
-//        .withLogConsumer(outputFrame -> System.out.print(outputFrame.getUtf8String()))
         .withReuse(true);
 
     container.start();
